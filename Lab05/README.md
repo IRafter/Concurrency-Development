@@ -38,3 +38,5 @@ Successfully tested with five philosophers completing three thinking and eating 
 ## TODO
 
 No further modifications currently planned.
+## GitHub Repository
+https://github.com/IRafter/Concurrency-Development

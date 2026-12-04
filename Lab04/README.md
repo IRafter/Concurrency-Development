@@ -51,3 +51,5 @@ GNU General Public License v3 or later (GPL-3.0-or-later).
 ## TODO
 
 No further modifications currently planned.
+## GitHub Repository
+https://github.com/IRafter/Concurrency-Development
